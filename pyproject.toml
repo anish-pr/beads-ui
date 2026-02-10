@@ -32,9 +32,9 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/anishpras/beads-ui"
-Repository = "https://github.com/anishpras/beads-ui"
-Issues = "https://github.com/anishpras/beads-ui/issues"
+Homepage = "https://github.com/anish-pr/beads-ui"
+Repository = "https://github.com/anish-pr/beads-ui"
+Issues = "https://github.com/anish-pr/beads-ui/issues"
 
 [project.scripts]
 beads-ui = "beads_ui:main"

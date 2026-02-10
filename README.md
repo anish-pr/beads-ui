@@ -52,7 +52,7 @@ pip install beads-ui
 Or from source:
 
 ```bash
-git clone https://github.com/anishpras/beads-ui
+git clone https://github.com/anish-pr/beads-ui
 cd beads-ui
 pip install -e .
 ```
